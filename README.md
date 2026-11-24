@@ -10,11 +10,11 @@ I have completed a **Design Verification Internship at VLSIMINDS (A Division of 
 
 ## 🔧 Technical Skills
 
-### HDL
+### 💻 HDL
 - Verilog
 - SystemVerilog
 
-### RTL Design & Verification
+### 🏗️ RTL Design & Verification
 - RTL Design
 - Functional Verification
 - SystemVerilog Testbench Development
@@ -24,23 +24,22 @@ I have completed a **Design Verification Internship at VLSIMINDS (A Division of 
 - Functional Coverage
 - Simulation & Waveform Debugging
 
-### UVM
+### 🧩 UVM
 - UVM Testbench Architecture
 - Sequence Items & Sequences
 - Sequencers & Drivers
 - Monitors & Agents
 - Scoreboards
 - UVM Environment & Test Classes
-- Virtual Sequences and Sequencers
-- RAL(Register Abstraction Layer)
-  
-### Protocols
+- Virtual Sequences & Sequencers
+- Register Abstraction Layer (RAL)
+
+### 🔌 Protocols
 - AMBA APB
 - SPI
 - UART
-- I2C
 
-### EDA Tools
+### 🛠️ EDA Tools
 - Synopsys VCS
 - Siemens Questa
 - ModelSim
@@ -52,20 +51,27 @@ I have completed a **Design Verification Internship at VLSIMINDS (A Division of 
 ### 🔹 APB-SPI Master
 **Verilog | RTL Design | Functional Verification**
 
-- Designed an APB-controlled SPI Master using Verilog.
+- Designed an APB-controlled SPI Master.
 - Implemented APB interface, SPI clock generation, Slave Select control, and serial data shifting.
-- Developed module-level testbenches and verified APB transactions and SPI data-transfer functionality.
-- Performed simulation, waveform analysis, and RTL debugging.
+- Verified APB transactions and SPI data-transfer functionality through simulation.
+
+### 🔹 APB Master UVM Verification
+**SystemVerilog | UVM | QuestaSim**
+
+- Developed a UVM-based verification environment for an APB Master.
+- Verified read, write, reset, wait-state, and error scenarios.
+- Implemented Driver, Monitor, Agent, Environment, and Scoreboard.
+- Performed waveform analysis and scoreboard-based checking.
 
 ### 🔹 Synchronous FIFO
-**Verilog | RTL Design | UVM-Based Verification**
+**SystemVerilog | RTL Design | UVM-Based Verification**
 
 - Designed a parameterized synchronous FIFO.
 - Implemented read/write pointer architecture and Full/Empty flag logic.
 - Verified data integrity, overflow, and underflow scenarios.
-- Performed simulation and waveform-based debugging.
 
 ### 🔹 Hamming (7,4) Encoder & Decoder
+**Verilog | Digital Design | Verification**
 
 - Implemented Hamming (7,4) encoding and decoding logic.
 - Designed parity generation and syndrome calculation.
@@ -97,28 +103,33 @@ I have completed a **Design Verification Internship at VLSIMINDS (A Division of 
 
 ## 💼 Experience
 
-**VLSIMINDS — Design Verification Intern**  
-*15-Week Internship Program*
+### VLSIMINDS — A Division of S2C Semiconductors Pvt. Ltd.
+**Design Verification Intern | 15-Week Internship Program**
 
-**Maven Silicon — Advanced VLSI Design & Verification Trainee**  
-*March 2026 – Present*
+### Maven Silicon
+**Advanced VLSI Design & Verification Trainee | March 2026 – Present**
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Engineering – Electronics & Communication Engineering**  
-East West College of Engineering, Bengaluru  
-**2022 – 2026 | CGPA: 8.3/10**
+**Bachelor of Engineering – Electronics & Communication Engineering**
+
+East West College of Engineering, Bengaluru
+
+- 2022 – 2026
+- CGPA: 8.3/10
 
 ---
 
 ## 📫 Connect With Me
 
-📧 **Email:** mailmekeerthanm@gmail.com
-
-💼 **LinkedIn:** [Keerthan M](https://www.linkedin.com/in/keerthan-m-b26689316/)
+- 📧 **Email:** [mailmekeerthanm@gmail.com](mailto:mailmekeerthanm@gmail.com)
+- 💼 **LinkedIn:** [Keerthan M](https://www.linkedin.com/in/keerthan-m-b26689316/)
+- 💻 **GitHub:** [Explore My Repositories](https://github.com/YOUR_GITHUB_USERNAME)
 
 ---
 
 ### Design • Verify • Debug • Deliver 🚀
+
+⭐ Always learning and exploring the world of VLSI Design and ASIC Verification.
