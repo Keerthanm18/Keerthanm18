@@ -126,7 +126,7 @@ East West College of Engineering, Bengaluru
 
 - 📧 **Email:** [mailmekeerthanm@gmail.com](mailto:mailmekeerthanm@gmail.com)
 - 💼 **LinkedIn:** [Keerthan M](https://www.linkedin.com/in/keerthan-m-b26689316/)
-- 💻 **GitHub:** [Explore My Repositories](https://github.com/YOUR_GITHUB_USERNAME)
+- 💻 **GitHub:** [Explore My Repositories](https://github.com/Keerthanm18?tab=repositories)
 
 ---
 
