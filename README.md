@@ -95,6 +95,7 @@ I have completed a **Design Verification Internship at VLSIMINDS (A Division of 
 ## 📚 Currently Learning
 
 - Advanced ASIC Design & Verification
+- AMBA protocol
 - UVM Verification Methodology
 - Constrained-Random Verification
 - Advanced SystemVerilog Verification Techniques
@@ -107,7 +108,7 @@ I have completed a **Design Verification Internship at VLSIMINDS (A Division of 
 **Design Verification Intern | 15-Week Internship Program**
 
 ### Maven Silicon
-**Advanced VLSI Design & Verification Trainee | March 2026 – Present**
+**Advanced VLSI Design & Verification Trainee | June 2026 – Present**
 
 ---
 
