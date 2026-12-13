@@ -1,3 +1,4 @@
+
 # Hi, I'm Keerthan 👋
 
 ### RTL Design & ASIC Design Verification
@@ -48,12 +49,12 @@ I have completed a **Design Verification Internship at VLSIMINDS (A Division of 
 
 ## 📂 Projects
 
-### 🔹 APB-SPI Master
-**Verilog | RTL Design | Functional Verification**
+### 🔹 UART Transmitter and Receiver – RTL Design & UVM-Based Functional Verification
+**SystemVerilog | RTL Design | UVM | Siemens QuestaSim**
 
-- Designed an APB-controlled SPI Master.
-- Implemented APB interface, SPI clock generation, Slave Select control, and serial data shifting.
-- Verified APB transactions and SPI data-transfer functionality through simulation.
+- Designed and implemented an 8-bit UART transmitter and receiver with FSM-based control logic and baud-rate generation.
+- Developed a modular UVM verification environment with separate transmitter and receiver agents, virtual sequencer, sequences, and scoreboard.
+- Achieved **100% functional coverage across 24 coverage bins**, including transmitter and receiver coverage.
 
 ### 🔹 APB Master UVM Verification
 **SystemVerilog | UVM | QuestaSim**
@@ -62,6 +63,13 @@ I have completed a **Design Verification Internship at VLSIMINDS (A Division of 
 - Verified read, write, reset, wait-state, and error scenarios.
 - Implemented Driver, Monitor, Agent, Environment, and Scoreboard.
 - Performed waveform analysis and scoreboard-based checking.
+
+### 🔹 APB-SPI Master
+**Verilog | RTL Design | Functional Verification**
+
+- Designed an APB-controlled SPI Master.
+- Implemented APB interface, SPI clock generation, Slave Select control, and serial data shifting.
+- Verified APB transactions and SPI data-transfer functionality through simulation.
 
 ### 🔹 Synchronous FIFO
 **SystemVerilog | RTL Design | UVM-Based Verification**
